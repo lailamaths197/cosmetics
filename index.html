@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmetics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    
+</head>
+<body>
+    <div>
+        <!--Header-->
+<nav>
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center shadow-xl/20 rounded-lg px-5">
+    <!-- Logo -->
+    <div>
+        <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40">
+    </div>
+    <div class="text-xl flex flex-row justify-between items-center border border-1 border-gray-400 rounded-full px-2 h-10">
+        <span><i class="bi bi-search"></i></span>
+        <input type="text" placeholder="Search lipsticks... " class = "text-gray-700">
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8 items-center">
+      <a href="index.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Home</a>
+      
+      <!-- Dropdown Container -->
+      <div class="relative group">
+        <a href="shop.html"><button class="text-2xl font-semibold group-hover:underline group-hover:text-pink-600 flex items-center gap-1 focus:outline-none">
+          Shop
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button></a>
+
+        <!-- Dropdown Menu -->
+        <div class="absolute hidden group-hover:block bg-white text-gray-800 mt-2 py-2 w-48 rounded-md shadow-xl z-20">
+          <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Eye Makeup</a>
+          <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Fragrance</a>
+          <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Hair care</a>
+            <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Lipsticks</a>
+            <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Nails</a>
+            <a href="#" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Skincare</a>
+        </div>
+      </div>
+
+       <a href="offers.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Offers</a>
+        <a href="about.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">About</a>
+         <a href="contact.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Contact</a>
+         <a href="cart.html">
+            <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        <a href="register.html">
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+         
+    </div>
+    
+
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden flex items-center">
+      <button id="mobile-menu-button" class="hover:text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu Content -->
+  <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+    <a href="index.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Home</a>
+    <div class="px-3 py-2">
+      <span class="font-semibold"><a href="shop.html">Shop</a></span>
+      <div class="pl-4 mt-1 space-y-1">
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Eye Makeup</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Fragrance</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Hair care</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Lip Sticks</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Nails</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Skincare</a>
+
+      </div>
+    </div>
+    <a href="offers.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Offers</a>
+     <a href="about.html" class="block hover:bg-pink-600 px-3 py-2 rounded">About</a>
+      <a href="contact.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Contact</a>
+      <div class="flex flex-row gap-1">
+      <a href="cart.html">
+            <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <a href="#">
+        <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        </a>
+        <a href="register.html">
+        <div class="block text-xl border-2  rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+      </div>
+  </div>
+</nav>
+        <!--Banner-->
+          <div class="relative w-full mx-auto mt-2 overflow-hidden rounded-2xl shadow-2xl group" id="carousel">
+    
+    <!-- Slides Wrapper -->
+    <div id="slider" class="flex transition-transform duration-700 ease-in-out">
+      
+      <!-- Slide 1 -->
+      <div class="min-w-full relative h-[500px]">
+        <img src="./Assets/images/header1.png" class="w-full h-full object-cover" alt="Forest">
+        <!-- Absolute Overlay Button -->
+        <div class="absolute inset-0 flex flex-col items-start px-10 justify-center">
+          <button class="px-8 py-3 bg-pink-600 text-white font-semibold rounded-full transition-all transform hover:scale-105">
+            Shop Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="min-w-full relative h-[500px]">
+        <img src="./Assets/images/header2.png" class="w-full h-full object-cover" alt="Lake">
+        <div class="absolute inset-0 flex flex-col items-start pl-10 justify-center">
+        
+          <button class="px-8 py-3 bg-pink-600 text-white font-semibold rounded-full transition-all shadow-lg">
+            Shop Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="min-w-full relative h-[500px]">
+        <img src="./Assets/images/header3.png" class="w-full h-full object-cover" alt="Mountains">
+        <div class="absolute inset-0 flex flex-col items-start pl-10 justify-center">
+          <button class="px-8 py-3 bg-pink-600 text-white font-semibold rounded-full transition-all">
+            Shop Now
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-white/30 backdrop-blur-sm p-3 rounded-full hover:bg-white/50 text-white transition-all opacity-0 group-hover:opacity-100">
+      <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+
+    <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-white/30 backdrop-blur-sm p-3 rounded-full hover:bg-white/50 text-white transition-all opacity-0 group-hover:opacity-100">
+      <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+          <!--Section1-->
+  <div class="md:m-30 mt-20">
+    <h1 class="text-center text-2xl font-semibold font-Poppins">Where Luxury Meets Skin Science</h1>
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      <div class="imgcontainer ">
+        <img src="./Assets/images/swap1.webp" class="img-1" alt="Front Image">
+        <img src="./Assets/images/swap2.jpg" class="img-2" alt="Back Image">
+      </div>
+        <div class="md:w-70 md:w-100 lg:w-130 xl:w-250">
+          <p class="text-2xl">
+            At Glowify, we believe oil skins deserves premium care. Our Dermatologist-tested formula blends advanced ingredients with elegant skincare innovation- giving you confidence without compromise.
+          </p>
+        </div>
+    </div>
+  </div>
+  <!--Section2-->
+  <div>
+    <h1 class="text-center text-3xl font-semibold font-Poppins m-5">Powered by performance ingredients</h1>
+ <div class="marquee-container mb-10">
+  <div class="gap-10 marquee-track">
+    <!-- First set of 4 -->
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p1.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Tea Tree Extract</h1>
+      <p class="text-xl">Helps reduce acne and calms irritation.</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p2.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Hyaluronic Acid</h1>
+      <p class="text-xl">Provides hydration without heaviness</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p3.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Charcoal Complex</h1>
+      <p class="text-xl">Deep cleanses pores and remove impurities</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p4.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Niacinamide</h1>
+      <p class="text-xl">Refines pores and regulates excess oil production.</p>
+    </div>
+    <!-- Duplicate set for seamless looping -->
+   <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p1.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Tea Tree Extract</h1>
+      <p class="text-xl">Helps reduce acne and calms irritation.</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p2.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Hyaluronic Acid</h1>
+      <p class="text-xl">Provides hydration without heaviness</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p3.png" alt="p1" class="h-80">
+      <h1 class="text-xl font-semibold">Charcoal Complex</h1>
+      <p class="text-xl">Deep cleanses pores and remove impurities</p>
+    </div>
+    <div class="w-90 h-110 bg-pink-100">
+      <img src="./Assets/images/p4.png" alt="p1" class="h-80">
+     <h1 class="text-xl font-semibold">Niacinamide</h1>
+      <p class="text-xl">Refines pores and regulates excess oil production.</p>
+    </div>
+  </div>
+  </div>
+  </div>
+<!--Section3-->
+<div>
+  <h1 class="text-center text-3xl font-semibold font-Poppins">Featured Products</h1>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-15 my-5  md:m-30">
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/30">
+      <img src="./Assets/images/fp1.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/30">
+      <img src="./Assets/images/fp2.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/30">
+      <img src="./Assets/images/fp3.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/30">
+      <img src="./Assets/images/fp4.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/30">
+      <img src="./Assets/images/fp5.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+    <div class="hover:border-2 hover:border-pink-600 hover:-translate-y-5 rounded-lg p-3 shadow-lg/40">
+      <img src="./Assets/images/fp6.png" alt="fp1" class="h-80">
+      <h1 class="text-2xl font-semibold">Glow Matte Lipstick - Rose Bliss</h1>
+      <p class="text-xl">Ultra-smooth matte finish with 12-hour long wear.</p>
+      <p class="text-xl"><i class="bi bi-star-fill text-yellow-200"></i>4.8(214 Reviews)</p>
+      <p class="text-xl">Price: &#8377; 799</p>
+      <div class="flex flex-row justify-between">
+        <a href="cart.html">
+        <button class="bg-pink-600 text-white hover:bg-pink-700 text-2xl rounded-full py-2 px-3">Add to cart</button>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+          <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Section4-->
+<div>
+  <h1 class="text-center text-3xl font-Poppins font-semibold">Top Categories</h1>
+ <div class="relative w-full mx-auto px-4">
+  <!-- Carousel Wrapper -->
+  <div class="carousel-container flex overflow-x-auto m-5 gap-5 scroll-smooth snap-x snap-mandatory hide-scroll-bar py-4">
+    
+    <!-- Cards (6 total) -->
+    <!-- md:w-1/4 displays 4 cards (100%/4) -->
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c1.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Lipsticks</h1>
+      <p class="text-xl">Vibrant & Bold Color</p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c2.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Skincare</h1>
+      <p class="text-xl">Hydration Essentials</p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c3.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Eye Makeup</h1>
+      <p class="text-xl">Shadows & Liners</p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c4.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Hair Care</h1>
+      <p class="text-xl">Shampoos & Oils</p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c5.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Fragrance</h1>
+      <p class="text-xl">Luxurious Scents</p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    <div class="carousel-item flex-none w-[90%] md:w-1/4 snap-start p-6 rounded-lg shadow-xl/30 text-center">
+      <img src="./Assets/images/c6.png" alt="c1" class="hover:transition-transform duration-300 hover:rotate-y-180 h-70">
+      <h1 class="text-xl font-semibold">Nails</h1>
+      <p class="text-xl">Polish & Manicure </p>
+      <a href="shop.html">
+      <button class="px-3 py-2 bg-pink-600 text-white rounded-lg text-xl hover:bg-pink-700">Shop Now</button>
+      </a>
+    </div>
+    
+  </div>
+
+  <!-- Arrow Buttons (Positioned Absolutely) -->
+  <button id="prev" class="absolute left-0 top-1/2 -translate-y-1/2 bg-pink-200 text-gray-700 p-3 rounded-full shadow-lg">
+    &#10094;
+  </button>
+  <button id="next" class="absolute right-0 top-1/2 -translate-y-1/2 bg-pink-200 text-gray-700 p-3 rounded-full shadow-lg">
+    &#10095;
+  </button>
+</div>
+</div>
+<!--Section5-->
+<div class="mt-10 flex flex-col md:flex-row justify-around items-center">
+ <div class="relative flex items-center justify-center w-64 h-64 md:w-100 md:h-100">
+  <!-- Rotating Background Image -->
+  <img 
+    src="./Assets/images/flower.svg" 
+    class="absolute inset-0 w-full h-full object-cover rounded-full animate-spin-slow"
+    alt="Rotating Background"
+  />
+
+  <!-- Static Foreground Image -->
+  <img 
+    src="./Assets/images/poster1.png" 
+    class="relative md:z-10 md:w-100 md:h-100 object-cover rounded-full"
+    alt="Static Center"
+  />
+</div>
+<div>
+  <div class="flex flex-row  justify-between border-4 border-pink-600 bg-pink-200 px-3 py-6 rounded-full my-5">
+    <h1 class="text-4xl text-pink-600 font-semibold">01</h1>
+    <p class="text-2xl">Clean Beauty Promise</p>
+  </div>
+  <div class="flex flex-row-reverse  justify-between border-4 border-pink-600 bg-pink-200 px-3 py-6 rounded-full my-5">
+    <h1 class="text-4xl text-pink-600 font-semibold">02</h1>
+    <p class="text-2xl">Proven Results</p>
+  </div>
+  <div class="flex flex-row-reverse  justify-between border-4 border-pink-600 bg-pink-200 px-3 py-6 rounded-full my-5">
+    <h1 class="text-4xl text-pink-600 font-semibold">03</h1>
+    <p class="text-2xl">Expert Formulated</p>
+  </div>
+  <div class="flex flex-row  justify-between border-4 border-pink-600 bg-pink-200 px-3 py-6 rounded-full my-5">
+    <h1 class="text-4xl text-pink-600 font-semibold">04</h1>
+    <p class="text-2xl">Sustainable Beauty</p>
+  </div>
+
+</div>
+</div>
+<!--Section6-->
+<div class="relative min-w-full max-w-3xl mx-auto overflow-hidden rounded-xl shadow-lg/30 group mt-10">
+  <!-- Carousel Wrapper -->
+  <div id="carousel1" class="flex transition-transform duration-500 ease-in-out">
+    
+    <!-- Div 1 -->
+    <div class="min-w-full h-100 md:h-80 px-10 py-10">
+      <img src="./Assets/images/profile1.webp" alt="profile1" class="w-20 h-20 rounded-full border-2 border-pink-600">
+      <p class="text-2xl text-yellow-200"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+      <p class="text-xl">"Finally, a premium cream that controls my oil without damage my skin. My face stays matte even in humid weather."</p>
+      <p class="text-xl font-semibold">-Priya S., Chennai</p>
+    </div>
+    
+    <!-- Div 2 -->
+    <div class="min-w-full h-100 md:h-80 px-10 py-10">
+      <img src="./Assets/images/profile2.jpg" alt="profile2" class="w-20 h-20 rounded-full border-2 border-pink-600">
+      <p class="text-2xl text-yellow-200"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+      <p class="text-xl">"Finally, a premium cream that controls my oil without damage my skin. My face stays matte even in humid weather."</p>
+      <p class="text-xl font-semibold">-Ananya R.,Bangalore</p>
+    </div>
+    
+  </div>
+
+  <!-- Navigation Buttons -->
+  <button id="prev1" class="absolute left-3 top-1/2 -translate-y-1/2 bg-white hover:bg-white/40 p-2 border-1 rounded-full backdrop-blur-md transition-all">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+    </svg>
+  </button>
+
+  <button id="next1" class="absolute right-3 top-1/2 -translate-y-1/2 bg-white hover:bg-white/40 p-2 border-1 rounded-full backdrop-blur-md transition-all">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+</div>
+<!--Section7-->
+<div class="text-center bg-pink-600 text-white rounded-lg mt-20 md:mx-20 py-10">
+    <h1 class="text-3xl">Join The Inner Circle</h1><br>
+    <p class="text-xl">Sign up to receive early access to new launches, exclusive offers and skincare tips.</p><br>
+    <div>
+      <input type="email" placeholder="Enter your Email" class="bg-white text-gray-700 rounded-lg px-5 py-3">
+      <a><button class="bg-white text-black rounded-lg px-3 py-1">Register</button></a>
+    </div>
+  </div>
+<!--Section8-->
+<div class="flex flex-col md:flex-row items-center justify-evenly bg-pink-200 rounded-t-full mt-20">
+  <div>
+    <img src="./Assets/images/poster2.png" alt="poster2" class="h-100">
+  </div>
+  <div>
+    <div class="bg-pink-600 text-white text-center mx-25 py-5 mb-30 rounded-lg animate-tag">
+      <h1>Flash</h1>
+      <h1>50%</h1>
+      <h1>OFF</h1>
+    </div>
+    <p class="text-2xl font-semibold">"Glow confidently Every Day"</p>
+    <button class="bg-pink-600 text-white text-2xl px-3 py-4 rounded-lg">Shop Now</button>
+  </div>
+  <div>
+    <img src="./Assets/images/poster3.png" alt="poster3" class="h-80 animate-pro"">
+  </div>
+</div>
+<!--Footer-->
+<div class="grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4 justify-center text-2xl bg-pink-600 text-white mt-20 pt-10">
+   <div class="pt-5">
+    <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40 bg-white rounded-full">
+    <p>3rd Floor, Valasaravakam,</p>
+    <p>Chennai - 600800</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Quick Links</h1>
+    <p>Shop</p>
+    <p>New Arrivals</p>
+    <p>offers</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Support</h1>
+    <p>About</p>
+    <p>Contact</p>
+    <p>Terms & Conditions</p>
+    <p>Privacy Policy</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Social Media</h1>
+    <p><i class="bi bi-facebook"> </i><i class="bi bi-instagram"></i></p>
+   </div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+    </div>
+   
+<script src="./Assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div>
+<!--Header-->
+<nav>
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center shadow-xl/20 rounded-lg px-5">
+    <!-- Logo -->
+    <div>
+        <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40">
+    </div>
+    <div class="text-xl flex flex-row justify-between items-center border border-1 border-gray-400 rounded-full px-2 h-10">
+        <span><i class="bi bi-search"></i></span>
+        <input type="text" placeholder="Search lipsticks... " class = "text-gray-700">
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8 items-center">
+      <a href="index.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Home</a>
+      
+      <!-- Dropdown Container -->
+      <div class="relative group">
+        <a href="shop.html">
+        <button class="text-2xl font-semibold group-hover:underline group-hover:text-pink-600 flex items-center gap-1 focus:outline-none">
+          Shop
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        </a>
+
+        <!-- Dropdown Menu -->
+        <div class="absolute hidden group-hover:block bg-white text-gray-800 mt-2 py-2 w-48 rounded-md shadow-xl z-20">
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('Eyeliner')">Eye Makeup</a>
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('Fragrance')">Fragrance</a>
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('HairCare')">Hair care</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('LipSticks')">Lipsticks</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('Nails')">Nails</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600" onclick="filterProducts('SkinCare')">Skincare</a>
+        </div>
+      </div>
+
+       <a href="offers.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Offers</a>
+        <a href="about.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">About</a>
+         <a href="contact.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Contact</a>
+         <a href="cart.html">
+            <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        <a href="register.html">
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+         
+    </div>
+    
+
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden flex items-center">
+      <button id="mobile-menu-button" class="hover:text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu Content -->
+  <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+    <a href="index.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Home</a>
+    <div class="px-3 py-2">
+      <span class="font-semibold"><a href="shop.html">Shop</a></span>
+      <div class="pl-4 mt-1 space-y-1">
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('Eyeliner')">Eye Makeup</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('Fragrance')">Fragrance</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('HairCare')">Hair care</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('LipSticks')">Lip Sticks</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('Nails')">Nails</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600" onclick="filterProducts('SkinCare')">Skincare</a>
+
+      </div>
+    </div>
+    <a href="offers.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Offers</a>
+     <a href="about.html" class="block hover:bg-pink-600 px-3 py-2 rounded">About</a>
+      <a href="contact.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Contact</a>
+      <div class="flex flex-row gap-1">
+      <a href="cart.html">
+            <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <a href="#">
+        <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        </a>
+        <a href="register.html">
+        <div class="block text-xl border-2  rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+      </div>
+  </div>
+</nav>
+<!--Section1-->
+<div class="flex flex-col justify-between md:flex-row mt-10">
+  <div class="text-2xl md:w-[30%] rounded-lg p-5 >
+    <h1><i class="bi bi-filter-square font-semibold"></i> Filter</h1><br>
+    <div class="flex flex-col">
+    <select class="bg-gray-200">
+      <option>Brands</option>
+      <option>Glowify</option>
+      <option>LuxiAura</option>
+      <option>Plix</option>
+      <option>Velvete</option>
+      <option>AuraLips</option>
+    </select><br>
+    <select class="bg-gray-200">
+      <option>Color</option>
+      <option>classic Red</option>
+      <option>Wine Red</option>
+      <option>Cherry Red</option>
+      <option>Baby pink</option>
+      <option>Rose Pink</option>
+    </select><br>
+     <select class="bg-gray-200">
+      <option>Discount</option>
+      <option>10-20%</option>
+      <option>20-50%</option>
+      <option>50% & Above</option>
+      <option>Buy 1 &Get 1</option>
+      <option>Flat 100% Off</option>
+    </select><br>
+     <select class="bg-gray-200">
+      <option>Price</option>
+      <option>0-499</option>
+      <option>500-799</option>
+      <option>800-1099</option>
+      <option>1100& Above</option>
+      
+    </select>
+</div>
+  </div>
+  <div>
+    <div class="flex flex-col gap-5 md:flex-row justify-evenly mb-10">
+    <h1 class="text-2xl font-semibold"> Products</h1>
+    <button class="text-2xl bg-pink-600 text-white p-3 rounded-lg" onclick="filterProducts('all')">All</button>
+    <button class="text-2xl bg-pink-600 text-white p-3 rounded-lg" onclick="filterProducts('lowToHigh')">Low to High</button>
+    <button class="text-2xl bg-pink-600 text-white p-3 rounded-lg" onclick="filterProducts('highToLow')">High to low</button>
+      
+    </div>
+    <div id="productContainer" class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:grid-cols-3">
+      
+       
+    </div>
+  </div>
+</div>
+<!--Section2-->
+<div class="bg-pink-500 text-white rounded-lg mt-20 flex flex-col items-center md:flex-row">
+  <div>
+    <img src="./Assets/images/shop.PNG" alt="shop">
+  </div>
+  <div class="text-center  md:mx-20 py-10">
+    <h1 class="text-3xl">Join Our Beauty Circle</h1><br>
+    <p class="text-xl">Be the First to receive early access to new launches, exclusive offers and skincare tips.</p><br>
+    <div>
+      <input type="email" placeholder="Enter your Email" class="bg-white text-gray-700 rounded-lg px-5 py-3">
+      <a><button class="bg-white text-black rounded-lg px-3 py-1">Register</button></a>
+    </div>
+  </div>
+
+</div>
+<!--Footer-->
+<div class="grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4 justify-center text-2xl bg-pink-600 text-white mt-20 pt-10">
+   <div class="pt-5">
+    <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40 bg-white rounded-full">
+    <p>3rd Floor, Valasaravakam,</p>
+    <p>Chennai - 600800</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Quick Links</h1>
+    <p>Shop</p>
+    <p>New Arrivals</p>
+    <p>offers</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Support</h1>
+    <p>About</p>
+    <p>Contact</p>
+    <p>Terms & Conditions</p>
+    <p>Privacy Policy</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Social Media</h1>
+    <p><i class="bi bi-facebook"> </i><i class="bi bi-instagram"></i></p>
+   </div>
+
+
+</div>
+
+
+ 
+
+    </div>
+   <script src="./Assets/js/shop.js"></script> 
+</body>
+</html>

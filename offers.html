@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div>
+<!--Header-->
+<nav>
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center shadow-xl/20 rounded-lg px-5">
+    <!-- Logo -->
+    <div>
+        <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40">
+    </div>
+    <div class="text-xl flex flex-row justify-between items-center border border-1 border-gray-400 rounded-full px-2 h-10">
+        <span><i class="bi bi-search"></i></span>
+        <input type="text" placeholder="Search lipsticks... " class = "text-gray-700">
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8 items-center">
+      <a href="index.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Home</a>
+      
+      <!-- Dropdown Container -->
+      <div class="relative group">
+        <a href="shop.html"><button class="text-2xl font-semibold group-hover:underline group-hover:text-pink-600 flex items-center gap-1 focus:outline-none">
+          Shop
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button></a>
+
+        <!-- Dropdown Menu -->
+        <div class="absolute hidden group-hover:block bg-white text-gray-800 mt-2 py-2 w-48 rounded-md shadow-xl z-20">
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Eye Makeup</a>
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Fragrance</a>
+          <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Hair care</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Lipsticks</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Nails</a>
+            <a href="shop.html" class="block px-4 py-2 hover:text-white hover:bg-pink-600">Skincare</a>
+        </div>
+      </div>
+
+       <a href="offers.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Offers</a>
+        <a href="about.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">About</a>
+         <a href="contact.html" class="text-2xl font-semibold hover:underline hover:text-pink-600">Contact</a>
+         <a href="cart.html">
+            <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        <a href="register.html">
+        <div class="text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+         
+    </div>
+    
+
+    <!-- Mobile Menu Button -->
+    <div class="md:hidden flex items-center">
+      <button id="mobile-menu-button" class="hover:text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu Content -->
+  <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+    <a href="index.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Home</a>
+    <div class="px-3 py-2">
+      <span class="font-semibold"><a href="shop.html">Shop</a></span>
+      <div class="pl-4 mt-1 space-y-1">
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Eye Makeup</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Fragrance</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Hair care</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Lip Sticks</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Nails</a>
+        <a href="shop.html" class="block text-sm hover:text-pink-600">Skincare</a>
+
+      </div>
+    </div>
+    <a href="offers.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Offers</a>
+     <a href="about.html" class="block hover:bg-pink-600 px-3 py-2 rounded">About</a>
+      <a href="contact.html" class="block hover:bg-pink-600 px-3 py-2 rounded">Contact</a>
+      <div class="flex flex-row gap-1">
+      <a href="cart.html">
+            <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-600 hover:text-white">
+                <i class="bi bi-cart3"></i>
+            </div>
+        </a>
+        <a href="#">
+        <div class="block text-xl border-2 rounded-full p-1 hover:bg-pink-200">
+            <p class="text-pink-600"><i class="bi bi-heart-fill"></i></p>
+        </div>
+        </a>
+        <a href="register.html">
+        <div class="block text-xl border-2  rounded-full p-1 hover:bg-pink-600 hover:text-white">
+            <i class="bi bi-person"></i>
+       </div>
+        </a>
+      </div>
+  </div>
+</nav>
+<!--Banner-->
+ <div class="relative w-full max-w-6xl mx-auto overflow-hidden rounded-lg shadow-lg group mt-10">
+  <!-- Carousel Wrapper -->
+  <div id="carousel-slider" class="flex transition-transform duration-700 ease-in-out">
+    <!-- Slide 1 -->
+    <div class="w-full flex-shrink-0">
+      <img src="./Assets/images/offerposter1.png" class="w-full h-120 object-cover" alt="Slide 1">
+    </div>
+    <!-- Slide 2 -->
+    <div class="w-full flex-shrink-0">
+      <img src="./Assets/images/offerposter2.png" class="w-full h-120 object-cover" alt="Slide 2">
+    </div>
+  </div>
+
+  <!-- Navigation Arrows (Hidden by default, shown on hover via 'group-hover') -->
+  <button onclick="moveSlide(-1)" class="absolute top-1/2 left-4 -translate-y-1/2 bg-white/70 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-white">
+    <svg xmlns="http://w3.org" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+    </svg>
+  </button>
+  <button onclick="moveSlide(1)" class="absolute top-1/2 right-4 -translate-y-1/2 bg-white/70 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-white">
+    <svg xmlns="http://w3.org" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+</div>
+<!--Section1-->
+<div class="mt-10 md:m-20">
+    <h1 class="text-3xl font-semibold"> Buy 1 Get 1 Free</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-20 mt-5">
+        <div class="shadow-lg/30 rounded-lg overflow-hidden">
+            <img src="./Assets/images/offer3.webp" alt="offer1" class="w-full h-100 rounded-lg transition-transform duration-500 hover:scale-95 object-cover">
+            <h1 class="text-2xl font-semibold">Vitamin C + SPF Duo</h1>
+            <p class="text-xl">Daily Production Bundle</p>
+            <p class="text-xl">&#8377; 350</p>
+            <button class="p-3 rounded-lg text-xl border-1 border-pink-600 w-full hover:bg-pink-200">Add To Cart</button>
+        </div>
+        <div class="shadow-lg/30 rounded-lg overflow-hidden">
+            <img src="./Assets/images/offer2.webp" alt="offer1" class="w-full h-100 rounded-lg  transition-transform duration-500 hover:scale-95 object-cover">
+            <h1 class="text-2xl font-semibold">Vitamin C + SPF Duo</h1>
+            <p class="text-xl">Daily Production Bundle</p>
+            <p class="text-xl">&#8377; 350</p>
+            <button class="p-3 rounded-lg text-xl border-1 border-pink-600 w-full hover:bg-pink-200">Add To Cart</button>
+        </div>
+        <div class="shadow-lg/30 rounded-lg overflow-hidden">
+            <img src="./Assets/images/offer1.avif" alt="offer1" class="w-full h-100 rounded-lg  transition-transform duration-500 hover:scale-95 object-cover">
+            <h1 class="text-2xl font-semibold">Vitamin C + SPF Duo</h1>
+            <p class="text-xl">Daily Production Bundle</p>
+            <p class="text-xl">&#8377; 350</p>
+            <button class="p-3 rounded-lg text-xl border-1 border-pink-600 w-full hover:bg-pink-200">Add To Cart</button>
+        </div>
+    </div>
+</div>
+<!--Section2-->
+<div class="flex flex-col md:flex-row justify-between items-center gap-15 mt-10">
+    <div class="md:w-200">
+        <img src="./Assets/images/offer4.png" alt="offer4" class="w-full rounded-lg">
+    </div>
+    <div>
+        <h1 class="text-2xl font-semibold">Exclusive Kit: The Midnight Repair Set</h1><br>
+        <p class="text-xl">
+            A curated collection of our most powerful overnight treatments. Include a full size Retinol Serum, Silk eye mask, and deep hydration night cream.
+        </p><br>
+        <p class="text-xl">&#8377; 350 <span class="line-through text-gray-300">&#8377;500</span> Save 35%</p><br>
+        <button class="bg-pink-600 text-white text-xl p-3 rounded-xl">Claim This Offer</button>
+        
+    </div>
+</div>
+<!--Section3-->
+<div class="text-center bg-pink-500 text-white rounded-lg mt-20 md:mx-20 py-10">
+    <h1 class="text-3xl">Join The Inner Circle</h1><br>
+    <p class="text-xl">Sign up to receive early access to new launches, exclusive offers and skincare tips.</p><br>
+    <div>
+      <input type="email" placeholder="Enter your Email" class="bg-white text-gray-700 rounded-lg px-5 py-3">
+      <a><button class="bg-white text-black rounded-lg px-3 py-1">Register</button></a>
+    </div>
+  </div>
+<!--Footer-->
+<div class="grid grid-cols-2  gap-5 md:grid-cols-3 lg:grid-cols-4 justify-center text-2xl bg-pink-600 text-white mt-20 pt-10">
+   <div class="pt-5">
+    <img src="./Assets/images/logo.png" alt="logo" class="w-40 h-40 bg-white rounded-full">
+    <p>3rd Floor, Valasaravakam,</p>
+    <p>Chennai - 600800</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Quick Links</h1>
+    <p>Shop</p>
+    <p>New Arrivals</p>
+    <p>offers</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Support</h1>
+    <p>About</p>
+    <p>Contact</p>
+    <p>Terms & Conditions</p>
+    <p>Privacy Policy</p>
+   </div>
+   <div>
+    <h1 class="font-semibold">Social Media</h1>
+    <p><i class="bi bi-facebook"> </i><i class="bi bi-instagram"></i></p>
+   </div>
+
+
+</div>
+
+
+    </div>
+    <script src="./Assets/js/offers.js"></script>
+</body>
+</html>
